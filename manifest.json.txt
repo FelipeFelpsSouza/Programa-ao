@@ -1,0 +1,10 @@
+{
+  "short_name": "BulletHell",
+  "name": "Bullet Hell Game",
+  "icons": [],
+  "start_url": "./index.html",
+  "background_color": "#05050a",
+  "theme_color": "#05050a",
+  "display": "standalone",
+  "orientation": "portrait"
+}
